@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heppy Gitar – Toko Gitar & Aksesoris</title>
+<meta name="description" content="Heppy Gitar: toko gitar elektrik, gitar akustik, senar, tas gitar, pick, dan aksesoris. Lihat lokasi dan hubungi kami.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="strings" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="wrap hero">
+    <!-- Ganti dengan logo toko: style="background-image:url('logo.jpg')" dan hapus emoji -->
+    <div class="avatar" id="avatar" role="img" aria-label="Logo Heppy Gitar">🎸</div>
+    <div>
+      <h1 id="nama">Heppy Gitar</h1>
+      <p class="tag" id="tagline">Gitar elektrik · Gitar akustik · Senar & aksesoris</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section>
+    <h2>Tentang toko</h2>
+    <p id="about">Heppy Gitar menjual gitar elektrik dan akustik, senar, tas gitar, pick, dan perlengkapan gitar lainnya. Chat lewat WhatsApp atau Instagram untuk tanya stok, harga, atau pesan barang.</p>
+  </section>
+
+  <section>
+    <h2>Info toko</h2>
+    <dl>
+      <dt>Nama toko</dt><dd id="b-nama">Heppy Gitar</dd>
+      <dt>Kota</dt><dd id="b-kota">Tegal, Jawa Tengah</dd>
+      <dt>Menjual</dt><dd id="b-exp">Gitar & perlengkapannya</dd>
+      <dt>Jam buka</dt><dd id="b-jam">Setiap hari, 09.00–20.00</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Produk</h2>
+    <ul class="chips" id="produk"></ul>
+  </section>
+
+  <section>
+    <h2>Hubungi kami</h2>
+    <div class="contacts">
+      <a class="btn" id="c-ig" target="_blank" rel="noopener">
+        <span class="ic">📷</span><span><b>Instagram</b><small id="ig-text"></small></span>
+      </a>
+      <a class="btn" id="c-wa" target="_blank" rel="noopener">
+        <span class="ic">💬</span><span><b>WhatsApp</b><small id="wa-text"></small></span>
+      </a>
+      <a class="btn" id="c-tel">
+        <span class="ic">📞</span><span><b>Telepon</b><small id="tel-text"></small></span>
+      </a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lokasi toko</h2>
+    <div class="map"><iframe id="map" title="Peta lokasi toko Heppy Gitar" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <p class="addr" id="alamat"></p>
+    <a class="btn-sm" id="rute" target="_blank" rel="noopener">Buka rute ke toko</a>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">© <span id="tahun"></span> Heppy Gitar</div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
